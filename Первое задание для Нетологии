@@ -1,0 +1,25 @@
+ticket_number = input("Введите номер билета:")
+
+ticket_str = str(ticket_number)
+
+if len(ticket_str) != 6:
+    print("Ошибка! Номер должен содержать 6 цифр")
+else:
+    digit1 = int(ticket_str[0])
+    digit2 = int(ticket_str[1])
+    digit3 = int(ticket_str[2])
+    digit4 = int(ticket_str[3])
+    digit5 = int(ticket_str[4])
+    digit6 = int(ticket_str[5])
+    
+    sum_left = digit1 + digit2 + digit3
+    
+    sum_right = digit4 + digit5 + digit6
+ 
+    if sum_left == sum_right:
+        print("Ура! Это счастливый билет!")
+    else:
+        print("К сожалению, это несчастливый билет")
+    
+    print(f"Первые три цифры: {digit1} + {digit2} + {digit3} = {sum_left}")
+    print(f"Последние три цифры: {digit4} + {digit5} + {digit6} = {sum_right}")
